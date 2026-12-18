@@ -179,7 +179,17 @@ const PEOPLE = [
 { id: "ga", group: "manager", name: "Giammarco Agostini", initials: "GA", role: "Co-Head of Asset Valuation", office: "Milan",
   bio: "Giammarco joined Quantyx in 2019 and co-leads the Asset Valuation Department. He focuses on the valuation of illiquid and private market assets, with extensive experience across private equity, venture capital, private debt, and infrastructure investments. His areas of expertise also include financial modelling, business plan analysis, and corporate finance advisory." },
 { id: "pb", group: "manager", name: "Prosperino Brandi", initials: "PB", role: "Junior Partner · Head of Venture Capital", office: "Milan",
-  bio: "Prosperino joined Quantyx in 2018, where he leads the Venture Capital Risk Management area and serves as Head of Risk Management for several asset management companies. He previously spent almost seven years at leading asset management firms. He graduated cum laude from Bocconi University." }];
+  bio: "Prosperino joined Quantyx in 2018, where he leads the Venture Capital Risk Management area and serves as Head of Risk Management for several asset management companies. He previously spent almost seven years at leading asset management firms. He graduated cum laude from Bocconi University." },
+{ id: "mte", group: "manager", name: "Massimo Terrizzano", initials: "MT", role: "Senior Advisor", office: "Milan",
+  bio: "Massimo joined Quantyx in 2025, bringing over 40 years of experience in asset management, investment strategy and risk management. His expertise spans portfolio management, asset allocation, financial modelling, fund selection and the valuation of financial instruments, including private equity and private debt investments." },
+{ id: "av", group: "manager", name: "Alessandro Veca", initials: "AV", role: "Head of Process Integration", office: "Milan",
+  bio: "Alessandro joined Quantyx in 2023. With over 20 years in finance, he has worked in risk management and data processing for major asset managers, covering UCITS and AIFMD funds, private banking and wealth management. His focus is quantitative and data analysis. He holds a PhD in Mathematics." },
+{ id: "np", group: "manager", name: "Nicola Possamai", initials: "NP", role: "Head of Research", office: "Milan",
+  bio: "Nicola joined Quantyx in 2019 and leads its Research Unit. Combining quantitative finance and data science, he translates business requirements into models and prototypes that become features of Quantyx RM, including risk modelling, fund cash-flow simulation, valuation and machine learning-based credit scoring. He holds the CAIA and FDP designations." },
+{ id: "lm", group: "manager", name: "Luca Montevecchi", initials: "LM", role: "Software Engineering Team Leader", office: "Milan",
+  bio: "Luca joined Quantyx in 2020 and leads the software development team. His expertise spans software engineering, cloud architecture and DevOps, with a focus on modernizing enterprise applications and cloud infrastructure, and delivering scalable, reliable solutions for the financial services industry." },
+{ id: "pt", group: "manager", name: "Paola Thiella", initials: "PT", role: "Legal & Corporate Affairs", office: "Milan",
+  bio: "Paola joined Quantyx in 2020. A lawyer with significant experience in legal and corporate affairs, including in regulated environments, she focuses on corporate law and regulatory matters." }];
 
 
 /* Headshots: drop a square-ish image named after the person's id
