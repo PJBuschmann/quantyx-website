@@ -149,49 +149,37 @@ export function EuropeMap() {
 }
 
 const PEOPLE = [
-{ id: "rb", group: "partner", name: "Roberto Botter", initials: "RB", role: "Managing Partner · Founder", office: "Milan", areas: ["Risk Methodology", "AIFM Mandates"],
-  bio: "Roberto co-founded Quantyx in 2009 after more than a decade leading risk functions at top European asset managers. His work shapes the firm's methodology for illiquid-asset risk modeling and its long-standing partnerships with AIFM clients across Italy and Luxembourg.",
-  prev: "Risk Lead · European Asset Manager · 2001–2009" },
-{ id: "ad", group: "partner", name: "Andrea Di Ciancia", initials: "AD", role: "Partner · Board Member", office: "Milan", areas: ["Private Equity", "Strategy"],
-  bio: "Andrea oversees the firm's private equity and infrastructure practice. He brings two decades of buy-side experience and is responsible for the strategic direction of Quantyx's institutional client relationships.",
-  prev: "Senior Investment Officer · European Pension Fund" },
-{ id: "ml", group: "partner", name: "Michel Lempicki", initials: "ML", role: "Partner · Head of Luxembourg", office: "Luxembourg", areas: ["AIFMD", "Business Development"],
-  bio: "Michel leads the Luxembourg office and serves as Head of Business Development for the firm's EU mandate base. He is a recognized voice in the Luxembourg AIFM ecosystem and a frequent speaker on regulatory matters.",
-  prev: "Head of Risk · Luxembourg ManCo · 2008–2018" },
-{ id: "mt", group: "partner", name: "Marilena Tucci", initials: "MT", role: "Partner · Operations", office: "Milan", areas: ["Operations", "Governance"],
-  bio: "Marilena leads firmwide operations, governance, and the internal control framework that underpins every Quantyx mandate. She joined the partnership in 2014.",
-  prev: "COO · Italian Asset Manager · 2005–2014" },
-{ id: "ea", group: "partner", name: "Enrico Ascari", initials: "EA", role: "Partner · Board Member", office: "Milan", areas: ["Valuation", "Methodology"],
-  bio: "Enrico chairs the Valuation Department, structurally separated from Risk Management and reporting independently to the Quantyx Board. His mandate is methodological rigor across all asset classes.",
-  prev: "Head of Valuation · European Banking Group" },
+{ id: "rb", group: "partner", name: "Roberto Botter", initials: "RB", role: "Managing Partner · Founder", office: "Milan",
+  bio: "Roberto co-founded Quantyx in 2009 after more than a decade leading risk functions at top European asset managers. His work shapes the firm's methodology for illiquid-asset risk modeling and its long-standing partnerships with AIFM clients across Italy and Luxembourg." },
+{ id: "ad", group: "partner", name: "Andrea Di Ciancia", initials: "AD", role: "Partner · Board Member", office: "Milan",
+  bio: "Andrea oversees the firm's private equity and infrastructure practice. He brings two decades of buy-side experience and is responsible for the strategic direction of Quantyx's institutional client relationships." },
+{ id: "ml", group: "partner", name: "Michel Lempicki", initials: "ML", role: "Partner · Head of Luxembourg", office: "Luxembourg",
+  bio: "Michel leads the Luxembourg office and serves as Head of Business Development for the firm's EU mandate base. He is a recognized voice in the Luxembourg AIFM ecosystem and a frequent speaker on regulatory matters." },
+{ id: "mt", group: "partner", name: "Marilena Tucci", initials: "MT", role: "Partner · Operations", office: "Milan",
+  bio: "Marilena leads firmwide operations, governance, and the internal control framework that underpins every Quantyx mandate. She joined the partnership in 2014." },
+{ id: "ea", group: "partner", name: "Enrico Ascari", initials: "EA", role: "Partner · Board Member", office: "Milan",
+  bio: "Enrico chairs the Valuation Department, structurally separated from Risk Management and reporting independently to the Quantyx Board. His mandate is methodological rigor across all asset classes." },
 
-{ id: "po", group: "manager", name: "Paolo Orlandi", initials: "PO", role: "Head of Business Development", office: "Milan", areas: ["Client Relations", "Mandates"],
-  bio: "Paolo leads business development for the Italian market, working closely with AIFMs, institutional LPs and ManCos to design tailored risk and valuation engagements.",
-  prev: "Senior Sales · European Asset Manager" },
-{ id: "ef", group: "manager", name: "Elisa Feliciati", initials: "EF", role: "Head of Private Equity", office: "Milan", areas: ["LBO", "Growth Capital"],
-  bio: "Elisa leads the Private Equity coverage team, with primary responsibility for LBO, growth, and special-situations mandates across the Quantyx client base.",
-  prev: "Investment Director · European PE Fund" },
-{ id: "dr", group: "manager", name: "Daniele Radice", initials: "DR", role: "Head of Private Debt", office: "Milan", areas: ["Direct Lending", "Distressed"],
-  bio: "Daniele runs the Private Debt practice — covering direct lending, mezzanine, distressed and debt-for-control strategies for both GP and LP clients.",
-  prev: "Credit Analyst · European Private Debt Fund" },
-{ id: "lb", group: "manager", name: "Linda Barsotti", initials: "LB", role: "Head of Real Estate", office: "Milan", areas: ["Real Estate", "Desktop Valuation"],
-  bio: "Linda leads the Real Estate team, with deep experience across core, value-add, opportunistic strategies and the firm's desktop valuation methodology.",
-  prev: "RE Investment Manager · European REIM" },
-{ id: "nr", group: "manager", name: "Noemi Ricchiuti", initials: "NR", role: "Head of Infrastructure", office: "Milan", areas: ["Infrastructure", "Energy Transition"],
-  bio: "Noemi covers infrastructure mandates spanning equity and debt, natural resources, and the firm's growing climate-risk practice for energy-transition assets.",
-  prev: "Infrastructure Analyst · European Infra Fund" },
-{ id: "ff", group: "manager", name: "Federico Fort", initials: "FF", role: "Head of Fund of Funds", office: "Milan", areas: ["Primaries", "Secondaries"],
-  bio: "Federico leads coverage of fund-of-funds mandates across primaries, secondaries and co-investments — including independent NAV review and LP-side oversight.",
-  prev: "FoF Portfolio Manager · Italian Pension Fund" },
-{ id: "as", group: "manager", name: "Angelo Soncini", initials: "AS", role: "Head of Valuation", office: "Milan", areas: ["Fair Value", "Model Control"],
-  bio: "Angelo leads the day-to-day operations of the Valuation Department, with end-to-end responsibility for delegated valuation mandates and model control engagements.",
-  prev: "Valuation Senior Manager · Big-4 Advisory" },
-{ id: "fb", group: "manager", name: "Francesco Benedet", initials: "FB", role: "Head of LP Relations", office: "Milan", areas: ["LP Mandates", "NAV Review"],
-  bio: "Francesco leads the firm's LP-facing practice, including independent NAV recalculation, fair value adjustment, and broader portfolio oversight services.",
-  prev: "Investor Relations · European Sovereign LP" },
-{ id: "ga", group: "manager", name: "Giammarco Agostini", initials: "GA", role: "Head of Valuation", office: "Milan", areas: ["AIFMD", "Regulatory Counsel"],
-  bio: "Giammarco oversees the legal function, advising on regulatory matters across AIFMD, UCITS, MiFID and PRIIPs frameworks, and supporting the firm's delegation mandates.",
-  prev: "Senior Legal Counsel · European AIFM" }];
+{ id: "po", group: "manager", name: "Paolo Orlandi", initials: "PO", role: "Head of Business Development", office: "Milan",
+  bio: "Paolo leads business development for the Italian market, working closely with AIFMs, institutional LPs and ManCos to design tailored risk and valuation engagements." },
+{ id: "ef", group: "manager", name: "Elisa Feliciati", initials: "EF", role: "Head of Private Equity", office: "Milan",
+  bio: "Elisa leads the Private Equity coverage team, with primary responsibility for LBO, growth, and special-situations mandates across the Quantyx client base." },
+{ id: "dr", group: "manager", name: "Daniele Radice", initials: "DR", role: "Head of Private Debt", office: "Milan",
+  bio: "Daniele runs the Private Debt practice — covering direct lending, mezzanine, distressed and debt-for-control strategies for both GP and LP clients." },
+{ id: "lb", group: "manager", name: "Linda Barsotti", initials: "LB", role: "Head of Real Estate", office: "Milan",
+  bio: "Linda leads the Real Estate team, with deep experience across core, value-add, opportunistic strategies and the firm's desktop valuation methodology." },
+{ id: "nr", group: "manager", name: "Noemi Ricchiuti", initials: "NR", role: "Head of Infrastructure", office: "Milan",
+  bio: "Noemi covers infrastructure mandates spanning equity and debt, natural resources, and the firm's growing climate-risk practice for energy-transition assets." },
+{ id: "ff", group: "manager", name: "Federico Fort", initials: "FF", role: "Head of Fund of Funds", office: "Milan",
+  bio: "Federico leads coverage of fund-of-funds mandates across primaries, secondaries and co-investments — including independent NAV review and LP-side oversight." },
+{ id: "as", group: "manager", name: "Angelo Soncini", initials: "AS", role: "Head of Valuation", office: "Milan",
+  bio: "Angelo leads the day-to-day operations of the Valuation Department, with end-to-end responsibility for delegated valuation mandates and model control engagements." },
+{ id: "fb", group: "manager", name: "Francesco Benedet", initials: "FB", role: "Head of LP Relations", office: "Milan",
+  bio: "Francesco leads the firm's LP-facing practice, including independent NAV recalculation, fair value adjustment, and broader portfolio oversight services." },
+{ id: "ga", group: "manager", name: "Giammarco Agostini", initials: "GA", role: "Head of Valuation", office: "Milan",
+  bio: "Giammarco oversees the legal function, advising on regulatory matters across AIFMD, UCITS, MiFID and PRIIPs frameworks, and supporting the firm's delegation mandates." },
+{ id: "pb", group: "manager", name: "Prosperino Brandi", initials: "PB", role: "Head of Venture Capital", office: "Milan",
+  bio: "Prosperino leads the Venture Capital practice, covering seed, early-stage and late-stage portfolios for both GP and LP clients. He focuses on the valuation and risk challenges specific to high-growth, data-scarce companies, from round-based pricing to exit scenario analysis." }];
 
 
 /* Headshots: drop a square-ish image named after the person's id
@@ -300,21 +288,6 @@ export function People({ route, navigate }) {
               <BracketLabel>BIOGRAPHY</BracketLabel>
               <p style={{ marginTop: 20 }}>{selected.bio}</p>
 
-              <div className="bio-areas">
-                <BracketLabel>AREAS OF EXPERTISE</BracketLabel>
-                <div className="bio-areas-grid">
-                  {selected.areas.map((a) =>
-                <span key={a} className="bio-area-chip">{a}</span>
-                )}
-                </div>
-              </div>
-
-              <div className="bio-prev">
-                <span className="mono" style={{ fontSize: 10, color: "var(--sage-500)", letterSpacing: "0.14em" }}>PREVIOUS</span>
-                <div className="mono" style={{ marginTop: 8, fontSize: 12, color: "var(--forest-700)", letterSpacing: "0.06em" }}>
-                  {selected.prev}
-                </div>
-              </div>
             </div>
 
             <div className="bio-foot">
@@ -521,20 +494,6 @@ export function People({ route, navigate }) {
         .bio-body p {
           color: var(--ink); font-size: 16px; line-height: 1.65;
           margin: 0;
-        }
-        .bio-areas { margin-top: 40px; }
-        .bio-areas-grid {
-          display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px;
-        }
-        .bio-area-chip {
-          padding: 8px 14px; background: var(--bone);
-          border: 1px solid var(--line);
-          font-size: 12px; color: var(--forest-700);
-          letter-spacing: 0.02em;
-        }
-        .bio-prev {
-          margin-top: 40px; padding-top: 32px;
-          border-top: 1px solid var(--line);
         }
         .bio-foot {
           padding: 24px 48px 40px;
