@@ -149,15 +149,15 @@ export function EuropeMap() {
 }
 
 const PEOPLE = [
-{ id: "rb", group: "partner", name: "Roberto Botter", initials: "RB", role: "Managing Partner · Founder", office: "Milan",
+{ id: "rb", group: "partner", name: "Roberto Botter", initials: "RB", role: "CEO", office: "Milan",
   bio: "Roberto founded Quantyx in 2009. He brings over two decades of extensive experience in financial services, having held key leadership and governance roles within major domestic institutional investors, including asset management companies, endowment and advisory firms. His expertise spans investment risk management, asset valuation, and alternative investments advisory." },
-{ id: "ad", group: "partner", name: "Andrea Di Ciancia", initials: "AD", role: "Partner · Board Member", office: "Milan",
+{ id: "ad", group: "partner", name: "Andrea Di Ciancia", initials: "AD", role: "Founding Partner", office: "Milan",
   bio: "Andrea co-founded Quantyx in 2009. He has extensive experience in financial services, having worked for leading Italian and international financial institutions in risk management roles. His expertise spans investment risk management, asset valuation and alternative investments. He holds both the CFA and FRM designations." },
-{ id: "ml", group: "partner", name: "Michel Lempicki", initials: "ML", role: "Partner · Head of Luxembourg", office: "Luxembourg",
+{ id: "ml", group: "partner", name: "Michel Lempicki", initials: "ML", role: "Managing Director", office: "Luxembourg",
   bio: "Since 1996 in Luxembourg, Michel has an extensive knowledge of the Analytics industry. He setup the Luxembourg operations of S&P Fund Services, a company later sold to Morningstar and then, all European operations for StatPro, a service provider for public assets purchased in 2019 by Confluence Technology. Michel opened Quantyx Luxembourg in 2021." },
-{ id: "mt", group: "partner", name: "Marilena Tucci", initials: "MT", role: "Partner · Operations", office: "Milan",
+{ id: "mt", group: "partner", name: "Marilena Tucci", initials: "MT", role: "Partner · Product Owner", office: "Milan",
   bio: "Marilena joined Quantyx in 2012 and oversees the Quantyx RM platform, models and IT. A mathematician by training, she previously worked in business intelligence and data analysis in consumer credit and consulting firms. Her expertise spans risk management for alternative funds, proprietary risk modelling, and ICT risk." },
-{ id: "ea", group: "partner", name: "Enrico Ascari", initials: "EA", role: "Partner · Board Member", office: "Milan",
+{ id: "ea", group: "partner", name: "Enrico Ascari", initials: "EA", role: "Partner · CEO of Quantyx SIM", office: "Milan",
   bio: "Enrico joined Quantyx in 2015 and became CEO of Quantyx SIM in 2025. He brings over 40 years of experience in financial services, having held senior executive roles at leading investment management firms. His expertise spans investment and risk management, private capital and asset valuation." },
 
 { id: "po", group: "manager", name: "Paolo Orlandi", initials: "PO", role: "Head of Business Development", office: "Milan",
@@ -172,13 +172,13 @@ const PEOPLE = [
   bio: "Noemi joined Quantyx in 2019 and heads the Infrastructure Risk Management Business Unit, covering the full spectrum of infrastructure segments. Her experience also extends to other alternative investments, including private equity, venture capital and private debt. She holds the GFR certification." },
 { id: "ff", group: "manager", name: "Federico Fort", initials: "FF", role: "Head of Fund of Funds", office: "Milan",
   bio: "Federico joined Quantyx in 2019, where he heads the Fund of Funds business unit advising institutional investors. His expertise spans due diligence on alternative investment funds, risk reporting and data-driven portfolio monitoring. He holds a postgraduate Master’s degree in Economics and Finance from Ca’ Foscari University of Venice." },
-{ id: "as", group: "manager", name: "Angelo Soncini", initials: "AS", role: "Head of Valuation", office: "Milan",
+{ id: "as", group: "manager", name: "Angelo Soncini", initials: "AS", role: "Co-Head of Asset Valuation", office: "Milan",
   bio: "Angelo joined Quantyx in 2018 and co-heads the Asset Valuation Department. He specialises in the valuation of illiquid and private assets for asset managers, covering private equity, venture capital, private debt, and infrastructure. His expertise also includes financial modelling, business plan review and corporate finance." },
 { id: "fb", group: "manager", name: "Francesco Benedet", initials: "FB", role: "Head of LP Relations", office: "Milan",
   bio: "Francesco leads the firm's LP-facing practice, including independent NAV recalculation, fair value adjustment, and broader portfolio oversight services." },
-{ id: "ga", group: "manager", name: "Giammarco Agostini", initials: "GA", role: "Head of Valuation", office: "Milan",
+{ id: "ga", group: "manager", name: "Giammarco Agostini", initials: "GA", role: "Co-Head of Asset Valuation", office: "Milan",
   bio: "Giammarco joined Quantyx in 2019 and co-leads the Asset Valuation Department. He focuses on the valuation of illiquid and private market assets, with extensive experience across private equity, venture capital, private debt, and infrastructure investments. His areas of expertise also include financial modelling, business plan analysis, and corporate finance advisory." },
-{ id: "pb", group: "manager", name: "Prosperino Brandi", initials: "PB", role: "Head of Venture Capital", office: "Milan",
+{ id: "pb", group: "manager", name: "Prosperino Brandi", initials: "PB", role: "Junior Partner · Head of Venture Capital", office: "Milan",
   bio: "Prosperino joined Quantyx in 2018, where he leads the Venture Capital Risk Management area and serves as Head of Risk Management for several asset management companies. He previously spent almost seven years at leading asset management firms. He graduated cum laude from Bocconi University." }];
 
 
